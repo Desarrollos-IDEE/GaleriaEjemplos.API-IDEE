@@ -14,9 +14,7 @@ export async function getConfig() {
             minZoom: 4,
             center: [-467062.8225, 4683459.6216]
         },
-        layers: [
-            { layer: LAYERS.mbtiles() },
-        ],
+        layers: [],
         plugins: [PLUGINS.Layerswitcher()],
     };
 }
