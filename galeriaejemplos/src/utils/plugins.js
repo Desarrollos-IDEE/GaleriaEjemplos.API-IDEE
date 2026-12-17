@@ -69,7 +69,7 @@ export function mapPlugins() {
             modeSelectLayers: 'eyes',  //'eyes', 'radio'
             isMoveLayers: true,
             https: true,
-            http: true,
+            http: false,
             showCatalog: false,
             displayLabel: false,
             ...customOpts

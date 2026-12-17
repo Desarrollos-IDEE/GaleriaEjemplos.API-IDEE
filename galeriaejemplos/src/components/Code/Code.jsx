@@ -14,39 +14,42 @@ import { oneDark } from "@codemirror/theme-one-dark";
 import "./Code.css";
 
 
-export default function Code({ htmlCode, cssCode, jsCode, onChangeHTML, onChangeCSS, onChangeJS, onExecute, executionError }) {
-
-  const [tab, setTab] = useState("html");
+export default function Code({ htmlCode, cssCode, jsCode, onChangeHTML, onChangeCSS, onChangeJS, onExecute, onDownload, executionError, showJS, showCSS }) {
+  const [tab, setTab] = useState(showJS ? "js" : "html");
 
   const editorRef = useRef(null);
   const viewRef = useRef(null);
 
-  const getCode = () => {
-    return tab === "html" ? htmlCode : tab === "css" ? cssCode : jsCode;
-  };
-
-  const handleChange = v => ({ html: onChangeHTML, css: onChangeCSS, js: onChangeJS }[tab]?.(v));
+  useEffect(() => {
+    if ((tab === 'js' && !showJS) || (tab === 'css' && !showCSS)) {
+      setTab('html');
+    }
+  }, [showJS, showCSS, tab]);
 
   useEffect(() => {
 
-    if (!editorRef.current) {
-      return;
+    if (!editorRef.current) return;
+
+    if (viewRef.current) {
+      viewRef.current.destroy();
     }
 
-    // Destruir editor anterior
-    viewRef.current && (viewRef.current.destroy(), viewRef.current = null);
-
-    let language = tab === "html" ? html() : tab === "css" ? css() : javascript();
+    const language = tab === "html" ? html() : tab === "css" ? css() : javascript();
+    const code = tab === "html" ? htmlCode : tab === "css" ? cssCode : jsCode;
+    const handleChange = { html: onChangeHTML, css: onChangeCSS, js: onChangeJS }[tab];
 
     const startState = EditorState.create({
-      doc: getCode(), extensions: [basicSetup, language, EditorView.lineWrapping, oneDark, EditorView.updateListener.of((update) => {
-
-        if (update.docChanged) {
-          const value = update.state.doc.toString();
-          handleChange(value);
-        }
-
-      }),
+      doc: code,
+      extensions: [
+        basicSetup,
+        language,
+        EditorView.lineWrapping,
+        oneDark,
+        EditorView.updateListener.of((update) => {
+          if (update.docChanged && handleChange) {
+            handleChange(update.state.doc.toString());
+          }
+        }),
 
         EditorView.theme({
           "&": { height: "100%" }, ".cm-scroller": { overflow: "auto" },
@@ -59,31 +62,26 @@ export default function Code({ htmlCode, cssCode, jsCode, onChangeHTML, onChange
     viewRef.current = new EditorView({ state: startState, parent: editorRef.current });
 
     return () => {
-      viewRef.current && (viewRef.current.destroy(), viewRef.current = null);
+      if (viewRef.current) {
+        viewRef.current.destroy();
+        viewRef.current = null;
+      }
     };
 
   }, [tab]);
 
   useEffect(() => {
 
-    if (!viewRef.current) {
-      return;
-    }
+    if (!viewRef.current) return;
 
     const currentValue = viewRef.current.state.doc.toString();
-    const newValue = getCode();
+    const newValue = tab === "html" ? htmlCode : tab === "css" ? cssCode : jsCode;
 
-    if (currentValue === newValue) {
-      return;
+    if (currentValue !== newValue) {
+      viewRef.current.dispatch({
+        changes: { from: 0, to: currentValue.length, insert: newValue },
+      });
     }
-
-    viewRef.current.dispatch({
-      changes: {
-        from: 0,
-        to: currentValue.length,
-        insert: newValue,
-      },
-    });
 
   }, [htmlCode, cssCode, jsCode]);
 
@@ -92,10 +90,19 @@ export default function Code({ htmlCode, cssCode, jsCode, onChangeHTML, onChange
       <div className="m-code-header">
         <div className="m-code-tabs">
           <button className={tab === "html" ? "active" : ""} onClick={() => setTab("html")}> HTML </button>
-          <button className={tab === "css" ? "active" : ""} onClick={() => setTab("css")}> CSS </button>
-          <button className={tab === "js" ? "active" : ""} onClick={() => setTab("js")}> JS </button>
+          {showCSS && (<button className={tab === "css" ? "active" : ""} onClick={() => setTab("css")}> CSS </button>)}
+          {showJS && (<button className={tab === "js" ? "active" : ""} onClick={() => setTab("js")}> JS </button>)}
         </div>
-        <button className="m-code-execute" onClick={onExecute}> Ejecutar </button>
+        <div className="m-code-actions">
+          <button className="m-code-execute" onClick={onExecute} title="Ejecutar">
+            <span className="m-code-icon icon-play" />
+            <span>Ejecutar</span>
+          </button>
+          <button className="m-code-execute" onClick={onDownload} title="Descargar">
+            <span className="m-code-icon icon-download" />
+            <span>Descargar</span>
+          </button>
+        </div>
       </div>
       <div ref={editorRef} className="m-code-editor" />
       {executionError && (

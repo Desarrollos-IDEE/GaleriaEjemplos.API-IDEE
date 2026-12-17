@@ -12,10 +12,10 @@ export default function Search({ onSearch }) {
     <div className="header-search">
       <input
         type="search"
-        placeholder="Buscar ejemplos por nombre o descripción..."
+        placeholder="Buscar ejemplo..."
         value={value}
         onChange={handleChange}
-        aria-label="Buscar ejemplos"
+        aria-label="Buscar ejemplo"
       />
     </div>
   );

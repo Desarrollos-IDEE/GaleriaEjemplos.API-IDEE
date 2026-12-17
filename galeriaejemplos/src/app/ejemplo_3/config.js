@@ -14,10 +14,10 @@ export async function getConfig() {
             center: [-467062.8225, 4983459.6216],
         },
         layers: [
-            { layer: LAYERS.landuse },
-            { layer: LAYERS.provincias },
-            { layer: LAYERS.ua },
-            { layer: LAYERS.delegaciones },
+            { layer: LAYERS.landuse() },
+            { layer: LAYERS.provincias() },
+            { layer: LAYERS.ua() },
+            { layer: LAYERS.delegaciones() },
         ],
         plugins: [PLUGINS.Locator({ position: 'TC' }), PLUGINS.Viewmanagement({position: 'TL'}), PLUGINS.Layerswitcher({position: 'TL'}), PLUGINS.ShareMap(), PLUGINS.MouseSRS()],
     }

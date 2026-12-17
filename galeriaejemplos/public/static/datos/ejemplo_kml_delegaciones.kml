@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="delegaciones_ign_pau" id="delegaciones_ign_pau">
+	<SimpleField name="id" type="string"></SimpleField>
+	<SimpleField name="nombre" type="string"></SimpleField>
+	<SimpleField name="categoria" type="string"></SimpleField>
+	<SimpleField name="calle" type="string"></SimpleField>
+	<SimpleField name="numero" type="string"></SimpleField>
+	<SimpleField name="codigo_postal" type="string"></SimpleField>
+	<SimpleField name="localidad" type="string"></SimpleField>
+	<SimpleField name="provincia" type="string"></SimpleField>
+	<SimpleField name="telefono" type="string"></SimpleField>
+	<SimpleField name="ultima_actualizacion" type="string"></SimpleField>
+</Schema>
+<Folder><name>delegaciones_ign_pau</name>
+  <Placemark id="delegaciones_ign_pau.1">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-scm-madrid</SimpleData>
+		<SimpleData name="nombre">Servicios centrales - La casa del mapa - Central Madrid</SimpleData>
+		<SimpleData name="categoria">servicio_central_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle General Ibáñez de Íbero</SimpleData>
+		<SimpleData name="numero">3</SimpleData>
+		<SimpleData name="codigo_postal">28003</SimpleData>
+		<SimpleData name="localidad">Madrid</SimpleData>
+		<SimpleData name="provincia">Madrid</SimpleData>
+		<SimpleData name="telefono">+34 915 97 97 01</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.7103,40.4458</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.2">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cgf-santiago-de-compostela</SimpleData>
+		<SimpleData name="nombre">Observatorio Geofísico de Santiago</SimpleData>
+		<SimpleData name="categoria">centro_geofisico</SimpleData>
+		<SimpleData name="calle">Cuesta Santa Isabel</SimpleData>
+		<SimpleData name="numero">S/N</SimpleData>
+		<SimpleData name="codigo_postal">15705</SimpleData>
+		<SimpleData name="localidad">Santiago de Compostela</SimpleData>
+		<SimpleData name="provincia">A Coruña</SimpleData>
+		<SimpleData name="telefono">+34 981 58 53 92</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.5508,42.885</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.3">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cgf-logrono</SimpleData>
+		<SimpleData name="nombre">Observatorio Geofísico de Logroño</SimpleData>
+		<SimpleData name="categoria">centro_geofisico</SimpleData>
+		<SimpleData name="calle">Paseo de las cabras</SimpleData>
+		<SimpleData name="numero">S/N</SimpleData>
+		<SimpleData name="codigo_postal">26007</SimpleData>
+		<SimpleData name="localidad">Logroño</SimpleData>
+		<SimpleData name="provincia">La Rioja</SimpleData>
+		<SimpleData name="telefono">+34 941 75 92 65 (Servicio Regional)</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-2.5032,42.4577</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.4">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cas-yebes</SimpleData>
+		<SimpleData name="nombre">Centro astronómico de Yebes</SimpleData>
+		<SimpleData name="categoria">centro_astronomico</SimpleData>
+		<SimpleData name="calle">Cerro de la Palera</SimpleData>
+		<SimpleData name="numero">S/N</SimpleData>
+		<SimpleData name="codigo_postal">19141</SimpleData>
+		<SimpleData name="localidad">Yebes</SimpleData>
+		<SimpleData name="provincia">Guadalajara</SimpleData>
+		<SimpleData name="telefono">+34 949 29 03 37 Ext.202</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.0894,40.5255</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.5">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cas-alcala-de-henares</SimpleData>
+		<SimpleData name="nombre">Centro de Investigación de las Ciencias Geográficas y Astronómicas</SimpleData>
+		<SimpleData name="categoria">centro_astronomico</SimpleData>
+		<SimpleData name="calle">Calle Escultor Claudio</SimpleData>
+		<SimpleData name="numero">S/N</SimpleData>
+		<SimpleData name="codigo_postal">28871</SimpleData>
+		<SimpleData name="localidad">Alcalá de Henares</SimpleData>
+		<SimpleData name="provincia">Madrid</SimpleData>
+		<SimpleData name="telefono">+34 918 85 50 60, +34 918 85 50 61</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.3413,40.5025</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.6">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-rom-madrid</SimpleData>
+		<SimpleData name="nombre">Real Observatorio Astronómico - La casa del mapa - ROM</SimpleData>
+		<SimpleData name="categoria">centro_astronomico_rom</SimpleData>
+		<SimpleData name="calle">Calle Alfonso XII</SimpleData>
+		<SimpleData name="numero">3 Retiro</SimpleData>
+		<SimpleData name="codigo_postal">28014</SimpleData>
+		<SimpleData name="localidad">Madrid</SimpleData>
+		<SimpleData name="provincia">Madrid</SimpleData>
+		<SimpleData name="telefono">+34 915 06 12 61</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.6884,40.4094</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.7">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cgf-sonseca</SimpleData>
+		<SimpleData name="nombre">Centro Sismológico de Sonseca</SimpleData>
+		<SimpleData name="categoria">centro_geofisico</SimpleData>
+		<SimpleData name="calle">Ctra. N401</SimpleData>
+		<SimpleData name="numero">km 96.5</SimpleData>
+		<SimpleData name="codigo_postal">45450</SimpleData>
+		<SimpleData name="localidad">Sonseca</SimpleData>
+		<SimpleData name="provincia">Toledo</SimpleData>
+		<SimpleData name="telefono">+34 925 38 31 08</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.9444,39.6754</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.8">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cgf-san-pablo-de-los-montes</SimpleData>
+		<SimpleData name="nombre">Observatorio de S. Pablo de los Montes</SimpleData>
+		<SimpleData name="categoria">centro_geofisico</SimpleData>
+		<SimpleData name="calle"></SimpleData>
+		<SimpleData name="numero"></SimpleData>
+		<SimpleData name="codigo_postal">45120</SimpleData>
+		<SimpleData name="localidad">San Pablo de los Montes</SimpleData>
+		<SimpleData name="provincia">Toledo</SimpleData>
+		<SimpleData name="telefono">+34 925 41 51 80</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.3288,39.548</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.9">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cgf-alicante</SimpleData>
+		<SimpleData name="nombre">Observatorio Geofísico de Alicante</SimpleData>
+		<SimpleData name="categoria">centro_geofisico</SimpleData>
+		<SimpleData name="calle">Plaza de San Juan de Dios</SimpleData>
+		<SimpleData name="numero">3</SimpleData>
+		<SimpleData name="codigo_postal">03010</SimpleData>
+		<SimpleData name="localidad">Alicante</SimpleData>
+		<SimpleData name="provincia">Alicante</SimpleData>
+		<SimpleData name="telefono">+34 965 25 73 12/ +34 965 25 70 07</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-0.4871,38.3555</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.10">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cas-gergal</SimpleData>
+		<SimpleData name="nombre">Centro Astronómico Hispano - Alemán (CAHA) de Calar Alto</SimpleData>
+		<SimpleData name="categoria">centro_astronomico</SimpleData>
+		<SimpleData name="calle">Ctra. de Calar Alto (pasado el núcleo urbano de Gergal)</SimpleData>
+		<SimpleData name="numero"></SimpleData>
+		<SimpleData name="codigo_postal">04080</SimpleData>
+		<SimpleData name="localidad">Gergal</SimpleData>
+		<SimpleData name="provincia">Almería</SimpleData>
+		<SimpleData name="telefono">+34 950 23 09 88 (Oficina), +34 950 63 25 00 (Observatorio)</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-2.5504,37.2226</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.11">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-cas-dilar</SimpleData>
+		<SimpleData name="nombre">Observatorio de Pico Veleta</SimpleData>
+		<SimpleData name="categoria">centro_astronomico</SimpleData>
+		<SimpleData name="calle">Pico Veleta</SimpleData>
+		<SimpleData name="numero"></SimpleData>
+		<SimpleData name="codigo_postal">18152</SimpleData>
+		<SimpleData name="localidad">Dílar</SimpleData>
+		<SimpleData name="provincia">Granada</SimpleData>
+		<SimpleData name="telefono">+34 958 48 20 02</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.3928,37.0663</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.12">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-a-coruna</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Galicia - La casa del mapa - A Coruña</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle San Andrés</SimpleData>
+		<SimpleData name="numero">162 - 3ª planta</SimpleData>
+		<SimpleData name="codigo_postal">15003</SimpleData>
+		<SimpleData name="localidad">A Coruña</SimpleData>
+		<SimpleData name="provincia">A Coruña</SimpleData>
+		<SimpleData name="telefono">+34 981 98 97 04</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.4064,43.368</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.13">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-almeria</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Andalucía - Almería</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Hermanos Machado</SimpleData>
+		<SimpleData name="numero">23 - 2ª planta</SimpleData>
+		<SimpleData name="codigo_postal">04004</SimpleData>
+		<SimpleData name="localidad">Almería</SimpleData>
+		<SimpleData name="provincia">Almería</SimpleData>
+		<SimpleData name="telefono">+34 950 75 94 36</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-2.4606,36.8358</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.14">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-almeria</SimpleData>
+		<SimpleData name="nombre">Delegación Andalucía Oriental / Observatorio Geofísico de Almería</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Camino de la Sismológica</SimpleData>
+		<SimpleData name="numero">26</SimpleData>
+		<SimpleData name="codigo_postal">04008</SimpleData>
+		<SimpleData name="localidad">Almería</SimpleData>
+		<SimpleData name="provincia">Almería</SimpleData>
+		<SimpleData name="telefono">+34 950 75 94 36 (Delegación) , +34 950 27 71 22 (Observatorio)</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-2.4593,36.8523</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.15">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-oviedo</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Asturias - La Casa del Mapa - Oviedo</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza de España</SimpleData>
+		<SimpleData name="numero">3 - 1ª planta - Edificio Moptma</SimpleData>
+		<SimpleData name="codigo_postal">33007</SimpleData>
+		<SimpleData name="localidad">Oviedo</SimpleData>
+		<SimpleData name="provincia">Asturias</SimpleData>
+		<SimpleData name="telefono">+34 984 76 93 35</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-5.8537,43.3605</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.16">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-avila</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Ávila</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Hornos Caleros</SimpleData>
+		<SimpleData name="numero">1 - planta baja</SimpleData>
+		<SimpleData name="codigo_postal">05001</SimpleData>
+		<SimpleData name="localidad">Ávila</SimpleData>
+		<SimpleData name="provincia">Ávila</SimpleData>
+		<SimpleData name="telefono">+34 920 080 675</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.6879,40.6567</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.17">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-caceres</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Extremadura - Cáceres</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Avenida Virgen de la Montaña</SimpleData>
+		<SimpleData name="numero">3</SimpleData>
+		<SimpleData name="codigo_postal">10002</SimpleData>
+		<SimpleData name="localidad">Cáceres</SimpleData>
+		<SimpleData name="provincia">Cáceres</SimpleData>
+		<SimpleData name="telefono">+34 927 749 135</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.3761,39.47125</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.18">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-badajoz</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Extremadura - Badajoz</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Avenida Europa</SimpleData>
+		<SimpleData name="numero">1 - planta baja</SimpleData>
+		<SimpleData name="codigo_postal">06004</SimpleData>
+		<SimpleData name="localidad">Badajoz</SimpleData>
+		<SimpleData name="provincia">Badajoz</SimpleData>
+		<SimpleData name="telefono">+34 924 97 94 97</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.9788,38.8728</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.19">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-barcelona</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Cataluña - Barcelona</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Carrer de Bergara</SimpleData>
+		<SimpleData name="numero">12 - 4ª planta</SimpleData>
+		<SimpleData name="codigo_postal">08002</SimpleData>
+		<SimpleData name="localidad">Barcelona</SimpleData>
+		<SimpleData name="provincia">Barcelona</SimpleData>
+		<SimpleData name="telefono">+34 93 520 96 23</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>2.1686,41.3862</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.20">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-burgos</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Burgos</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Vitoria</SimpleData>
+		<SimpleData name="numero">34 - planta baja</SimpleData>
+		<SimpleData name="codigo_postal">09004</SimpleData>
+		<SimpleData name="localidad">Burgos</SimpleData>
+		<SimpleData name="provincia">Burgos</SimpleData>
+		<SimpleData name="telefono">+34 947 76 91 80</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.6955,42.3418</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.21">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-santander</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Cantabria - La Casa del Mapa - Santander</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Luis Hoyos Sáinz</SimpleData>
+		<SimpleData name="numero">4 - 6ª planta</SimpleData>
+		<SimpleData name="codigo_postal">39001 </SimpleData>
+		<SimpleData name="localidad">Santander</SimpleData>
+		<SimpleData name="provincia">Cantabria</SimpleData>
+		<SimpleData name="telefono">+34 942 99 93 63</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.8206,43.4598</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.22">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-donostiasan-sebastian</SimpleData>
+		<SimpleData name="nombre">Servicio Regional del País Vasco - Donostia/San Sebastian</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza Pío XII</SimpleData>
+		<SimpleData name="numero">6</SimpleData>
+		<SimpleData name="codigo_postal">20010</SimpleData>
+		<SimpleData name="localidad">Donostia/San Sebastián</SimpleData>
+		<SimpleData name="provincia">Gipuzkoa/Guipúzcoa</SimpleData>
+		<SimpleData name="telefono">+34 943 98 93 45</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-1.9802,43.3064</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.23">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-granada</SimpleData>
+		<SimpleData name="nombre">Delegación Andalucía Oriental / Instituto de Radioastronomía Milimétrica (IRAM)</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Avenida Divina Pastora</SimpleData>
+		<SimpleData name="numero">7 y 9 (batería central) - local 23</SimpleData>
+		<SimpleData name="codigo_postal">18012</SimpleData>
+		<SimpleData name="localidad">Granada</SimpleData>
+		<SimpleData name="provincia">Granada</SimpleData>
+		<SimpleData name="telefono">+34 958 27 66 67 (Delegación) , +34 958 80 54 54 (IRAM)</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.6024,37.1844</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.24">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-jaen</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Andalucía - Jaén</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza de las Batallas</SimpleData>
+		<SimpleData name="numero">2</SimpleData>
+		<SimpleData name="codigo_postal">23007</SimpleData>
+		<SimpleData name="localidad">Jaén</SimpleData>
+		<SimpleData name="provincia">Jaén</SimpleData>
+		<SimpleData name="telefono">+34 953 99 91 05</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-3.7892,37.7727</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.25">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-logrono</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de La Rioja - La Casa del Mapa</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Gran Vía de Rey Juan Carlos I</SimpleData>
+		<SimpleData name="numero">49 - entreplanta izquierda</SimpleData>
+		<SimpleData name="codigo_postal">26005</SimpleData>
+		<SimpleData name="localidad">Logroño</SimpleData>
+		<SimpleData name="provincia">La Rioja</SimpleData>
+		<SimpleData name="telefono">+34 941 759016</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-2.4515,42.4642</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.26">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-malaga</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Andalucía - Málaga</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Ramos Carrión</SimpleData>
+		<SimpleData name="numero">48</SimpleData>
+		<SimpleData name="codigo_postal">29016</SimpleData>
+		<SimpleData name="localidad">Málaga</SimpleData>
+		<SimpleData name="provincia">Málaga</SimpleData>
+		<SimpleData name="telefono">+34 952 98 94 50</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.3939,36.7261</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.27">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-murcia</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Murcia - La Casa del Mapa</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza Balsas</SimpleData>
+		<SimpleData name="numero">1 - 1ª planta - Palacio de las Balsas</SimpleData>
+		<SimpleData name="codigo_postal">30001</SimpleData>
+		<SimpleData name="localidad">Murcia</SimpleData>
+		<SimpleData name="provincia">Murcia</SimpleData>
+		<SimpleData name="telefono">+34 968 98 92 59</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-1.1259,37.9857</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.28">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-ourense</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Galicia - Unidad Provincial - Ourense</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Parque de San Lázaro</SimpleData>
+		<SimpleData name="numero">1a - Edificio Subdelegación del Gobierno</SimpleData>
+		<SimpleData name="codigo_postal">32003</SimpleData>
+		<SimpleData name="localidad">Ourense</SimpleData>
+		<SimpleData name="provincia">Ourense</SimpleData>
+		<SimpleData name="telefono">+34 988 75 91 10</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.8624,42.3396</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.29">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-palencia</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - La Casa del Mapa - Palencia</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Avenida de Simón Nieto</SimpleData>
+		<SimpleData name="numero">10 - planta baja - Edificio Administrativo Uso Múltiple</SimpleData>
+		<SimpleData name="codigo_postal">34005</SimpleData>
+		<SimpleData name="localidad">Palencia</SimpleData>
+		<SimpleData name="provincia">Palencia</SimpleData>
+		<SimpleData name="telefono">+34 979 99 92 91</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.5385,42.0164</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.30">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-pontevedra</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Galicia - La Casa del Mapa - Diputación de Pontevedra, Cartoteca Provincial</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Padre Amoedo</SimpleData>
+		<SimpleData name="numero">1 - 2ª planta</SimpleData>
+		<SimpleData name="codigo_postal">36002</SimpleData>
+		<SimpleData name="localidad">Pontevedra</SimpleData>
+		<SimpleData name="provincia">Pontevedra</SimpleData>
+		<SimpleData name="telefono">+34 986 80 41 00</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6418,42.4335</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.31">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-salamanca</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Salamanca</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Gran Vía</SimpleData>
+		<SimpleData name="numero">31 - 3ª planta</SimpleData>
+		<SimpleData name="codigo_postal">37071</SimpleData>
+		<SimpleData name="localidad">Salamanca</SimpleData>
+		<SimpleData name="provincia">Salamanca</SimpleData>
+		<SimpleData name="telefono">+34 923 75 90 67</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-5.6597,40.9663</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.32">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-segovia</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Segovia</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza del Seminario</SimpleData>
+		<SimpleData name="numero">1</SimpleData>
+		<SimpleData name="codigo_postal">40071</SimpleData>
+		<SimpleData name="localidad">Segovia</SimpleData>
+		<SimpleData name="provincia">Segovia</SimpleData>
+		<SimpleData name="telefono">+34 921 75 91 24</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.1196,40.9493</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.33">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-sevilla</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Andalucía - Sevilla</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza de España</SimpleData>
+		<SimpleData name="numero">Sector III - 1ª planta</SimpleData>
+		<SimpleData name="codigo_postal">41071</SimpleData>
+		<SimpleData name="localidad">Sevilla</SimpleData>
+		<SimpleData name="provincia">Sevilla</SimpleData>
+		<SimpleData name="telefono">+34 955 56 93 20</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-5.987,37.3784</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.34">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-soria</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Soria</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Alfonso VIII</SimpleData>
+		<SimpleData name="numero">2</SimpleData>
+		<SimpleData name="codigo_postal">42003</SimpleData>
+		<SimpleData name="localidad">Soria</SimpleData>
+		<SimpleData name="provincia">Soria</SimpleData>
+		<SimpleData name="telefono">+34 975 75 92 20</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-2.4695,41.7637</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.35">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-toledo</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla La Mancha - La Casa del Mapa - Observatorio Geofísico de Toledo</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Avenida de Adolfo Suárez (Observatorio Geofísico)</SimpleData>
+		<SimpleData name="numero">km 3</SimpleData>
+		<SimpleData name="codigo_postal">45005</SimpleData>
+		<SimpleData name="localidad">Toledo</SimpleData>
+		<SimpleData name="provincia">Toledo</SimpleData>
+		<SimpleData name="telefono">+34 925 98 92 70</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.0503,39.8808</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.36">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-santa-cruz-de-tenerife</SimpleData>
+		<SimpleData name="nombre">Centro Geofísico de Canarias</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle La Marina</SimpleData>
+		<SimpleData name="numero">20 - 1ª planta</SimpleData>
+		<SimpleData name="codigo_postal">38001</SimpleData>
+		<SimpleData name="localidad">Santa Cruz de Tenerife</SimpleData>
+		<SimpleData name="provincia">Santa Cruz de Tenerife</SimpleData>
+		<SimpleData name="telefono">+34 922 29 57 52</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-16.2474,28.4724</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.37">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-valencia</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de la Comunidad Valenciana - Valencia</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Joaquín Ballester</SimpleData>
+		<SimpleData name="numero">39 - 5ª planta - Edificio Servicios Múltiples</SimpleData>
+		<SimpleData name="codigo_postal">46009</SimpleData>
+		<SimpleData name="localidad">Valencia</SimpleData>
+		<SimpleData name="provincia">Valencia</SimpleData>
+		<SimpleData name="telefono">+34 963 07 94 14</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-0.3913,39.482</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.38">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-valladolid</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Valladolid</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Francesco Scrimieri</SimpleData>
+		<SimpleData name="numero">1 - planta baja - Delegación de Gobierno en Castilla y León</SimpleData>
+		<SimpleData name="codigo_postal">47004 </SimpleData>
+		<SimpleData name="localidad">Valladolid</SimpleData>
+		<SimpleData name="provincia">Valladolid</SimpleData>
+		<SimpleData name="telefono">+34 983 99 91 72</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-4.7359,41.6485</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.39">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-zamora</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Castilla y León - Zamora</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Plaza de la Constitución</SimpleData>
+		<SimpleData name="numero">1</SimpleData>
+		<SimpleData name="codigo_postal">49071</SimpleData>
+		<SimpleData name="localidad">Zamora</SimpleData>
+		<SimpleData name="provincia">Zamora</SimpleData>
+		<SimpleData name="telefono">+34 980 75 91 41</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-5.7439,41.5046</coordinates></Point>
+  </Placemark>
+  <Placemark id="delegaciones_ign_pau.40">
+	<ExtendedData><SchemaData schemaUrl="#delegaciones_ign_pau">
+		<SimpleData name="id">ign-srm-zaragoza</SimpleData>
+		<SimpleData name="nombre">Servicio Regional de Aragón - La Casa del Mapa - Zaragoza</SimpleData>
+		<SimpleData name="categoria">servicio_regional_casa_mapa</SimpleData>
+		<SimpleData name="calle">Calle Coso</SimpleData>
+		<SimpleData name="numero">55 - 5ª planta</SimpleData>
+		<SimpleData name="codigo_postal">50001</SimpleData>
+		<SimpleData name="localidad">Zaragoza</SimpleData>
+		<SimpleData name="provincia">Zaragoza</SimpleData>
+		<SimpleData name="telefono">+34 976 99 90 24</SimpleData>
+		<SimpleData name="ultima_actualizacion">2025/10/27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-0.8796,41.6519</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

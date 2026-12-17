@@ -33,10 +33,62 @@
     color: white;
 }
 
+.m-code-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
 .m-code-execute {
-    margin-right: 10px;
-    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-right: 0;
+    background: #282c34;
+    color: #aaa;
+    font-size: 14px;
     cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+/* Iconos SVG */
+.m-code-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-color: #aaa;
+
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    transition: background-color 0.2s ease;
+}
+
+/* Ejecutar */
+.icon-play {
+    mask-image: url("https://componentes.idee.es/estaticos/Simbologia/svg/icons_cota/icn_play.svg");
+    -webkit-mask-image: url("https://componentes.idee.es/estaticos/Simbologia/svg/icons_cota/icn_play.svg");
+}
+
+/* Descargar */
+.icon-download {
+    mask-image: url("https://componentes.idee.es/estaticos/Simbologia/svg/icons_cota/icn_bajarArchivo.svg");
+    -webkit-mask-image: url("https://componentes.idee.es/estaticos/Simbologia/svg/icons_cota/icn_bajarArchivo.svg");
+}
+
+/* Hover */
+.m-code-execute:hover {
+    color: #fff;
+}
+
+.m-code-execute:hover .m-code-icon {
+    background-color: #fff;
 }
 
 .m-code-editor {

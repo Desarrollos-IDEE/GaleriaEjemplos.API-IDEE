@@ -49,7 +49,6 @@ export function createIframeDocument(htmlCode, cssCode, jsCode) {
 
     document.head.appendChild( errorScript );
 
-    // JAVASCRIPT DEL USUARIO
     const script = document.createElement("script");
     script.textContent = `
 try {
@@ -60,6 +59,32 @@ ${jsCode}
 `;
     document.body.appendChild( script );
 
+    injectRuntimeConfig(document);
+
     return ( "<!DOCTYPE html>" + document.documentElement.outerHTML );
 
+}
+
+function injectRuntimeConfig(document) {
+    const configurationScript = Array.from(
+        document.querySelectorAll('script[src]')
+    ).find(script =>
+        script.src.includes('configuration.js')
+    );
+
+    if (!configurationScript) return;
+
+    const runtimeScript = document.createElement('script');
+
+    runtimeScript.textContent = `
+        IDEE.config(
+            'SQL_WASM_URL',
+            'https://componentes.idee.es/api-idee/wasm/'
+        );
+    `;
+
+    configurationScript.insertAdjacentElement(
+        'afterend',
+        runtimeScript
+    );
 }

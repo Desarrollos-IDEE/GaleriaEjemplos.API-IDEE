@@ -1,17 +1,133 @@
 import { pluginClassNames } from "./constants";
 
 function getLayerParameters(layer) {
-    if (layer?.constructorParameters?.parameters) return layer.constructorParameters.parameters;
-    if (layer?.constructorParameters?.userParameters) return layer.constructorParameters.userParameters;
-    if (layer?.constructorParameters?.userParams) return layer.constructorParameters.userParams;
+    const params = layer?.constructorParameters;
+
+    if (!params) return {};
+
+    if (params.parameters) return params.parameters;
+    if (params.userParameters) return params.userParameters;
+    if (params.userParams) return params.userParams;
+    if (params.userParametersVar) return params.userParametersVar;
+    if (params.options) return params.options;
+
     return {};
+}
+
+function generateGenericRasterCode(layer, variableName) {
+    const olLayer = layer?.impl_?.olLayer;
+    const source = olLayer?.getSource();
+
+    if (!source?.getUrl || !source?.getParams) {
+        console.warn(`No se puede reconstruir la capa ${variableName}`);
+        return '';
+    }
+
+    const layerOptions = getOpenLayersLayerOptions(layer, olLayer);
+
+    const sourceOptions = {
+        url: source.getUrl(),
+        params: source.getParams()
+    };
+
+    const sourceProperties = Object.entries(sourceOptions)
+        .map(([key, value]) => `${key}: ${objectToCode(value)}`)
+        .join(',\n            ');
+
+    const layerProperties = Object.entries(layerOptions)
+        .map(([key, value]) => `${key}: ${objectToCode(value)}`)
+        .join(',\n        ');
+
+    return `
+const ${variableName} = new IDEE.layer.GenericRaster(
+    {},
+    {},
+    new ol.layer.Image({
+        source: new ol.source.ImageWMS({
+            ${sourceProperties}
+        }),
+        ${layerProperties}
+    })
+);
+`;
+}
+
+function generateGenericVectorCode(layer, variableName) {
+    const olLayer = layer?.impl_?.olLayer;
+    const source = olLayer?.getSource();
+
+    if (!source?.getUrl || !source?.getFormat) {
+        console.warn(`No se puede reconstruir la capa ${variableName}`);
+        return '';
+    }
+
+    const format = source.getFormat();
+
+    let formatCode;
+
+    if (format instanceof ol.format.GeoJSON) {
+        formatCode = 'new ol.format.GeoJSON()';
+    } else {
+        console.warn(`Formato no compatible en ${variableName}`);
+        return '';
+    }
+
+    let strategyCode;
+
+    if (source.strategy_ === ol.loadingstrategy.bbox) {
+        strategyCode = 'ol.loadingstrategy.bbox';
+    } else if (source.strategy_ === ol.loadingstrategy.all) {
+        strategyCode = 'ol.loadingstrategy.all';
+    } else {
+        console.warn(`Estrategia no compatible en ${variableName}`);
+        return '';
+    }
+
+    const layerOptions = getOpenLayersLayerOptions(layer, olLayer);
+
+    return `
+const ${variableName} = new IDEE.layer.GenericVector({}, {}, new ol.layer.Vector({
+    source: new ol.source.Vector({
+        url: ${objectToCode(source.getUrl())},
+        format: ${formatCode},
+        strategy: ${strategyCode}
+    }),
+    ${Object.entries(layerOptions)
+            .map(([key, value]) => `${key}: ${objectToCode(value)}`)
+            .join(',\n    ')}
+}));
+`;
+}
+
+function getOpenLayersLayerOptions(layer, olLayer) {
+    const properties = olLayer.getProperties?.() || {};
+    const implOptions = layer.impl_?.options || {};
+
+    const options = {
+        name: layer.name ?? implOptions.name,
+        legend: layer.legend ?? properties.legend ?? implOptions.legend,
+        opacity: olLayer.getOpacity?.(),
+        visible: olLayer.getVisible?.(),
+        zIndex: olLayer.getZIndex?.(),
+        minResolution: olLayer.getMinResolution?.(),
+        maxResolution: olLayer.getMaxResolution?.(),
+        extent: olLayer.getExtent?.()
+    };
+
+    Object.keys(options).forEach(key => {
+        if (options[key] === undefined || options[key] === null) {
+            delete options[key];
+        }
+    });
+
+    return options;
 }
 
 function objectToCode(value, indent = 0, ancestors = new WeakSet()) {
     const spaces = ' '.repeat(indent);
 
-    if (value === null) { return 'null';}
-    if (value === undefined) { return 'undefined';}
+    if (value === null) { return 'null'; }
+    if (value === undefined) { return 'undefined'; }
 
     if (typeof value === 'string') return JSON.stringify(value);
     if (typeof value === 'number' || typeof value === 'boolean') return String(value);
@@ -37,11 +153,11 @@ function objectToCode(value, indent = 0, ancestors = new WeakSet()) {
 
         const result = `{
 ${entries
-    .filter(([, val]) => val !== undefined)
-    .map(([key, val]) => {
-        return `${' '.repeat(indent + 4)}${key}: ${objectToCode(val, indent + 4, ancestors)}`;
-    })
-    .join(',\n')}
+                .filter(([, val]) => val !== undefined)
+                .map(([key, val]) => {
+                    return `${' '.repeat(indent + 4)}${key}: ${objectToCode(val, indent + 4, ancestors)}`;
+                })
+                .join(',\n')}
 ${spaces}}`;
         ancestors.delete(value);
         return result;
@@ -59,8 +175,22 @@ function generateMapCode(mapOptions) {
 }
 
 function generateLayerCode(layer, variableName) {
-    const type = layer?._type;
+    const olLayer = layer?.impl_?.olLayer;
 
+    if (olLayer instanceof ol.layer.Image) {
+        return generateGenericRasterCode(layer, variableName);
+    }
+
+    if (olLayer instanceof ol.layer.Vector) {
+        return generateGenericVectorCode(layer, variableName);
+    }
+
+    if (!layer?._type) {
+        console.warn('Tipo de capa no identificado:', layer);
+        return '';
+    }
+
+    const type = layer._type;
     const parameters = getLayerParameters(layer);
 
     return `const ${variableName} = new IDEE.layer.${type}(${objectToCode(parameters, 0)});`;
@@ -68,7 +198,19 @@ function generateLayerCode(layer, variableName) {
 
 
 function generateStyleCode(style, variableName) {
-    const options = style?.options_?.point ? style.options_ : {};
+
+    const generatorInfo = style?.__generatorInfo;
+
+    // Estilos con parámetros de constructor registrados
+    if (generatorInfo) {
+        const parameters = generatorInfo.parameterCode.join(', ');
+
+        return `const ${variableName} = new IDEE.style.${generatorInfo.type}(${parameters});`;
+    }
+
+    // Estilos Generic
+    const options = style?.options_ || {};
+
     return `const ${variableName} = new IDEE.style.Generic(${objectToCode(options, 0)});`;
 }
 
@@ -84,56 +226,73 @@ function generatePluginCode(plugin, variableName) {
 }
 
 
-// GENERAR TODO EL JS
-export function generateJS(mapOptions, layers, plugins) {
-    
-    const lines = [];
+export function generateJS(mapOptions, layers, plugins, customJSbefore, customJSafter) {
 
-    // 1. Crear mapa
+    const lines = [];
+    const generatedStyles = new Map();
+
+    // Personalización visualizador antes de la inicialización del mapa
+    if (customJSbefore) {
+        lines.push(
+            customJSbefore,
+            ''
+        );
+    }
+
+    // Crear mapa
     lines.push(
-        '// 1. Crear mapa',
         generateMapCode(mapOptions),
         ''
     );
 
-    // 2. Añadir capas
-    if(layers) {
-        lines.push(
-            '',
-            '// 2. Añadir capas'
-        )
+    // Añadir capas
+    if (layers) {
+
         layers.forEach((item, index) => {
             const layerName = `capa${index + 1}`;
-            const styleName = `estilo${index + 1}`;
+
             lines.push(
-                generateLayerCode( item.layer, layerName ),
+                generateLayerCode(item.layer, layerName),
                 `mapjs.addLayers(${layerName});`,
                 ''
             );
+
             if (item.style) {
+
+                // Comprobar si el estilo ya se ha generado
+                let styleName = generatedStyles.get(item.style);
+
+                // Si no existe, generarlo una sola vez
+                if (!styleName) {
+                    styleName = `estilo${generatedStyles.size + 1}`;
+                    generatedStyles.set(item.style, styleName);
+
+                    lines.push(
+                        generateStyleCode(item.style, styleName),
+                        ''
+                    );
+                }
+
+                // Asignar el estilo a la capa correspondiente
                 lines.push(
-                    generateStyleCode( item.style, styleName ),
                     `${layerName}.setStyle(${styleName});`,
                     ''
                 );
             }
-    
         });
     }
 
-    // 3. Añadir plugins
-    if(plugins) {
-        lines.push(
-            '',
-            '// 3. Añadir plugins'
-        )
+    // Añadir plugins
+    if (plugins) {
+
         plugins.forEach((plugin, index) => {
             const pluginName = `plugin${index + 1}`;
             const internalName = plugin?.name;
             const className = pluginClassNames[internalName];
-            if(className) {
+
+            if (className) {
                 lines.push(
-                    generatePluginCode( plugin, pluginName ),
+                    generatePluginCode(plugin, pluginName),
                     `mapjs.addPlugin(${pluginName});`,
                     ''
                 );
@@ -141,11 +300,20 @@ export function generateJS(mapOptions, layers, plugins) {
                 lines.push(
                     `// ¡Atención! plugin no soportado: ${internalName}`,
                     ''
-                )
+                );
             }
         });
     }
 
+    // Personalización visualizador después de la inicialización del mapa
+    if (customJSafter) {
+        lines.push(
+            customJSafter,
+            ''
+        );
+    }
+
     return lines.join('\n');
 }
+
 

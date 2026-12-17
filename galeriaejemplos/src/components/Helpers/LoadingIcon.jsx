@@ -15,7 +15,7 @@ const LoadingIcon = ({
             justifyContent: "center",
             alignItems: "center",
             backgroundColor,
-            backdropFilter: "blur(2px)", // subtle polish ✨ optional
+            backdropFilter: "blur(2px)", 
             zIndex: 9999,
         }}
     >

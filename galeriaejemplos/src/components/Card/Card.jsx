@@ -1,7 +1,7 @@
 'use client';
 import React, { Component } from 'react';
 
-import './Card.css'
+import './Card.css';
 
 class SamplesCard extends Component {
 
@@ -9,13 +9,15 @@ class SamplesCard extends Component {
         const { title, description, onClick } = this.props;
 
         return (
-            <div className="card-container">
+            <article className="card-container">
                 <div className="card-body">
-                    <div id="card-title">{title}</div>
-                    <div id="card-description">{description}</div>
-                    <button id="card-button" onClick={onClick}>Ver Ejemplo →</button>
+                    <h3 className="card-title">{title}</h3>
+                    <p className="card-description">{description}</p>
+                    <button className="card-button" onClick={onClick}>
+                        Ver ejemplo <span aria-hidden="true">→</span>
+                    </button>
                 </div>
-            </div>
+            </article>
         );
     }
 }
