@@ -188,13 +188,13 @@ export const metadatos = [
         category: 'capas',
         subcategory: 'vectoriales'
     },
-    // {
-    //     id: "ejemplo_24",
-    //     title: "MbTilesVector",
-    //     description: "Formato contenedor basado en una única base de datos SQLite que empaqueta teselas vectoriales organizadas por nivel de zoom y coordenadas junto con sus metadatos.",
-    //     category: 'capas',
-    //     subcategory: 'vectoriales'
-    // },
+    {
+        id: "ejemplo_24",
+        title: "MbTilesVector",
+        description: "Formato contenedor basado en una única base de datos SQLite que empaqueta teselas vectoriales organizadas por nivel de zoom y coordenadas junto con sus metadatos.",
+        category: 'capas',
+        subcategory: 'vectoriales'
+    },
     {
         id: "ejemplo_25",
         title: "Capa vector genérica (GenericVector)",

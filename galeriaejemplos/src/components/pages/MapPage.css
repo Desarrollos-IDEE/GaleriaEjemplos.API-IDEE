@@ -15,17 +15,78 @@
     overflow: hidden;
 }
 
-.resizer-arrow {
-    width: 18px;
-    height: 36px;
+/* Separador entre paneles */
+.panel-resizer {
+    position: relative;
+    flex: 0 0 12px;
+    height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 4px;
-    background: #666;
-    color: white;
-    font-size: 12px;
-    pointer-events: none;
+    background: #1e1e1e;
+    cursor: col-resize;
+    transition: background 0.2s ease;
+    z-index: 2;
+}
+
+/* Línea central */
+.panel-resizer::before {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 100%;
+    background: #dce0e5;
+    transition: background 0.2s ease;
+}
+
+/* Control de arrastre */
+.resizer-handle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 8px;
+    height: 42px;
+    border-radius: 6px;
+    background: #dce0e5;
+    transition: all 0.2s ease;
+}
+
+/* Líneas del control */
+.resizer-handle span {
+    width: 2px;
+    height: 3px;
+    border-radius: 2px;
+    background: #7d8793;
+}
+
+/* Hover */
+.panel-resizer:hover {
+    background: #edf2f8;
+}
+
+.panel-resizer:hover .resizer-handle {
+    background: #c9d9ed;
+    height: 52px;
+}
+
+.panel-resizer:hover .resizer-handle span {
+    background: #356da8;
+}
+
+/* Mientras se arrastra */
+.page-content.is-resizing .panel-resizer {
+    background: #e5edf7;
+}
+
+.page-content.is-resizing .resizer-handle {
+    background: #356da8;
+}
+
+.page-content.is-resizing .resizer-handle span {
+    background: #fff;
 }
 
 .panel-right {

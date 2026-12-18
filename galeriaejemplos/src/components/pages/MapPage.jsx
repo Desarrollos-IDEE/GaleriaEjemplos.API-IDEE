@@ -181,8 +181,16 @@ export default function MapPage({ title, config }) {
             showJS={showJS}
             showCSS={showCSS} />
         </section>
-        <div className="panel-resizer" onMouseDown={startResize}>
-          <div className="resizer-arrow"> ↔ </div>
+        <div
+          className="panel-resizer"
+          onMouseDown={startResize}
+          title="Arrastrar para redimensionar los paneles"
+        >
+          <div className="resizer-handle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
         </div>
         <section className="panel-right">
           <Map htmlCode={executedCode.html} cssCode={executedCode.css} jsCode={executedCode.js} onExecutionError={handleExecutionError} />
